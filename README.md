@@ -4,8 +4,7 @@ Learn data structures and algorithms by playing with them. Every lesson has a st
 
 ## Lessons available
 
-Sorting (17), Searching (7), Sliding Window (3), Two Pointer (3), Graph (14), Greedy (8), Dynamic Programming (13).
-Backtracking, Divide and Conquer, Bit Manipulation, Math, String, Tree and Trie, Heap, Recursion and Miscellaneous show reference cards for now.
+All 16 topics from the DSA_ALGORITHM sheet have lessons. Most algorithms are animated; the few not animated yet (Recursion: Fibonacci and tree traversal; Miscellaneous: reservoir sampling, Floyd, Kahn, Brent) show their sheet card with an "animation coming soon" note.
 
 ## Folder structure
 
@@ -19,9 +18,15 @@ js/lessons.js       searching, sliding window, two pointer lessons
 js/graphs.js        graph and greedy lessons
 js/dp.js            dynamic programming lessons and table view
 js/engine.js        shared player: renderers, controls, inputs
+js/shapes.js        shared tree, heap and graph drawing helpers
+js/backtracking.js  backtracking lessons
+js/dnc_bits_math.js divide and conquer, bit manipulation, math lessons
+js/strings.js       string lessons
+js/trees_heaps.js   tree, trie and heap lessons
+js/recursion_misc.js recursion and miscellaneous lessons
 js/layout.js        mobile menu drawer
 js/app.js           state, sidebar, navigation, start-up
-assets/             logos and icons
+assets/             logos (light and dark versions) and icons
 ```
 
 ## Run locally

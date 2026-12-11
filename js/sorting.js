@@ -72,7 +72,7 @@ function draw(s){const mx=Math.max(...base);$('bars').innerHTML=arr.map((v,i)=>`
 function say(t,speak=true){$('msg').textContent=t;if(speak&&$('nar')&&$('nar').checked&&'speechSynthesis' in window){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(t))}}
 function stepOnce(){if(finished)return false;const r=gen.next();if(r.done){finished=true;dn.fill(true);draw({});say('Sorted. Every bar is in its final place.');stop();return false}const s=r.value;if(s.c)comps++;if(s.w)writes++;draw(s);say(s.m);return true}
 function tick(){if(!running)return;if(!stepOnce())return;timer=setTimeout(tick,1000-$('spd').value*9.5)}
-function toggle(){if(running){stop();return}if(finished)load();running=true;$('play').textContent='Pause';tick()}
-function stop(){running=false;clearTimeout(timer);if('speechSynthesis' in window)speechSynthesis.cancel();const p=$('play');if(p)p.textContent='Play'}
+function toggle(){if(running){stop();return}if(finished)load();running=true;$('play').textContent='Pause';$('play').classList.add('run');tick()}
+function stop(){running=false;clearTimeout(timer);if('speechSynthesis' in window)speechSynthesis.cancel();const p=$('play');if(p){p.textContent='Play';p.classList.remove('run')}}
 function shuffle(){base=base.slice().sort(()=>Math.random()-.5);load()}
 function custom(){const v=$('cust').value.split(',').map(x=>x.trim()).filter(Boolean).map(Number);if(v.length<2||v.length>24||v.some(x=>!Number.isFinite(x)||x<1||x>999)){$('err').textContent='Enter 2 to 24 whole numbers between 1 and 999, separated by commas.';return}$('err').textContent='';base=v;load()}

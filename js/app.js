@@ -3,7 +3,7 @@ let done=new Set();try{done=new Set(JSON.parse((localStorage.getItem('playorithm
 const save=()=>{try{localStorage.setItem('playorithm-done',JSON.stringify([...done]))}catch(e){}};
 let page="Sorting",cur="bubble",base=[38,12,57,24,9,46,31,18,63,27],arr,dn,gen,running=false,timer,comps=0,writes=0,finished=false;
 const $=id=>document.getElementById(id);
-function nav(){const I=Object.keys(LESS);$('nav').innerHTML='<a class="brand" href="./" aria-label="Playorithm home"><img src="assets/logo-full.png" alt="Playorithm" width="220"></a><p>Watch algorithms run, step by step.</p><div class="sep">Interactive lessons</div>'+btn("Sorting")+I.map(btn).join('')+'<div class="sep">Reference cards, animations coming</div>'+Object.keys(REF).filter(k=>!LESS[k]).map(btn).join('');}
+function nav(){const I=Object.keys(LESS);$('nav').innerHTML='<a class="brand" href="./" aria-label="Playorithm home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-full-dark.png"><img src="assets/logo-full.png" alt="Playorithm" width="238" height="58"></picture></a><p>Watch algorithms run, step by step.</p><div class="sep">Interactive lessons</div>'+btn("Sorting")+I.map(btn).join('');}
 const btn=n=>`<button class="${n===page?'on':''}" onclick="go('${n}')">${n==="Sorting"?"Sorting Algorithms":n}<span class="ok">${done.has(n)?'✓':''}</span></button>`;
 function go(n){stop();Lstop();page=n;if(n!==LP.topic){LP.topic=n;LI=0;LP.in=null}nav();Layout.sync(n);show(n);window.scrollTo(0,0)}
 function planPage(n){const t=REF[n],e=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
