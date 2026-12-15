@@ -26,6 +26,7 @@ out.intro=0;for(const n of [...new Set([...Object.keys(REF),...Object.keys(LESS)
    if(c<2)throw new Error('only '+c+' frame(s)');out.animated++}
   catch(e){fail(n+' / '+row[0]+': '+e.message)}})}
 })()`,ctx);
+vm.runInContext("if(!Home||Home.courses.length<5||!Home.courses[0].ready||Home.courses.slice(1).some(c=>c.ready))throw new Error('Home page course cards are wrong')",ctx);
 const o=ctx.__out;
 console.log(`Sheet lessons outside Sorting: ${o.total}, intro lessons: ${o.intro}, animated and passing (all): ${o.animated}, frames drawn: ${o.frames}`);
 if(o.fail.length){console.log('\nFAILURES ('+o.fail.length+'):');o.fail.slice(0,15).forEach(f=>console.log(' - '+f));if(o.fail.length>15)console.log(' ...and '+(o.fail.length-15)+' more');process.exit(1)}

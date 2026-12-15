@@ -2,6 +2,10 @@
 
 Learn data structures and algorithms by playing with them. Every lesson has a step-by-step animation with play, pause, step, speed and voice narration, plus real-world examples, complexity, pros, cons, when to use, Java code and a "which one in real life" guide.
 
+## Home page
+
+The site opens on a home page with the Playorithm logo, an About section, a course search box and course cards: **Data Structures & Algorithms** (open now), plus **Java Fundamentals (B2A)**, **System Design**, **SQL** and **Spring Boot**. Cards that are not ready show an "under development" dialog. Edit the `COURSES` list in `js/home.js` to add a course or to open one (`ready:true`). The DSA app lives at `#dsa`, and the logo or "All courses" link returns to the home page.
+
 ## Start here
 
 New visitors land on **Start here: what is DSA?** before any algorithm. It has six animated lessons (what DSA is, why it matters, the building blocks, what an algorithm is, complexity and Big-O, how to learn here), eight **Data Structure Basics** demos (array, linked list, stack, queue, hash map, tree, heap, graph), a **Which structure to use?** table and a **Glossary**. Examples use everyday Indian apps such as UPI, IRCTC, Swiggy and Google Maps. Every lesson has a short quiz. Returning visitors continue where they stopped.
@@ -18,11 +22,13 @@ All 124 algorithms from the 16 topics in the DSA_ALGORITHM sheet are animated.
 index.html          page shell (header, sidebar, main area, script tags)
 css/styles.css      colours (light and dark), components
 css/responsive.css  laptop, tablet and mobile layouts
+css/home.css        home page and dialog styles
 js/data.js          topic data from the DSA_ALGORITHM sheets
 js/sorting.js       sorting lessons
 js/lessons.js       searching, sliding window, two pointer lessons
 js/graphs.js        graph and greedy lessons
 js/dp.js            dynamic programming lessons and table view
+js/home.js          home page: course cards, search, under-development dialog
 js/intro_lessons.js Start Here lessons and Data Structure Basics demos
 js/intro.js         Start Here pages: lesson template, quiz, guide table, glossary, Big-O chart
 js/voice.js         voice narration (remembers the Narrate choice)
