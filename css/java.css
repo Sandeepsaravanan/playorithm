@@ -1,0 +1,24 @@
+/* Playorithm: Java Fundamentals course pages (topic page, sidebar, code blocks). */
+.crumbs{font-size:14px;color:var(--mut);margin:0 0 6px}.crumbs a{color:var(--acc);text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.jmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px;font-size:14px;color:var(--mut)}
+.lv{font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line)}.lv-B{color:#15803d;background:color-mix(in srgb,#22c55e 14%,var(--panel))}.lv-I{color:#b45309;background:color-mix(in srgb,#f59e0b 16%,var(--panel))}.lv-A{color:#b91c1c;background:color-mix(in srgb,#ef4444 14%,var(--panel))}
+.oneline{font-size:18px;line-height:1.5;background:linear-gradient(135deg,color-mix(in srgb,var(--brand1) 10%,var(--panel)),color-mix(in srgb,var(--brand2) 10%,var(--panel)));border:1px solid var(--line);border-left:4px solid var(--brand1);border-radius:12px;padding:14px 18px;margin:0 0 16px}
+.jtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}.jtoc a{font-size:13.5px;font-weight:600;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}.jtoc a:hover{border-color:var(--acc);color:var(--acc)}
+.jsec{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2.4vw,22px);margin:0 0 16px;scroll-margin-top:16px}
+.jsec h2{font-size:21px;margin:0 0 10px}.jsec h3{font-size:17px;margin:16px 0 6px}.jsec p{margin:0 0 10px}.jsec ul,.jsec ol{margin:0 0 10px;padding-left:22px}.jsec li{margin:4px 0}
+.jsec code{font:0.9em ui-monospace,Menlo,Consolas,monospace;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+.note{background:color-mix(in srgb,var(--cmp) 14%,var(--panel));border:1px solid color-mix(in srgb,var(--cmp) 45%,transparent);border-radius:10px;padding:10px 14px}
+.code{background:#0f172a;border-radius:12px;margin:8px 0 12px;overflow:hidden;border:1px solid #1e293b}.chead{display:flex;justify-content:space-between;align-items:center;padding:6px 8px 6px 14px;background:#1e293b;color:#94a3b8;font-size:13px}.chead button{font:inherit;font-size:12.5px;color:#e2e8f0;background:#334155;border:0;border-radius:6px;padding:4px 10px;cursor:pointer}.chead button:hover{background:#475569}
+.code pre{margin:0;padding:14px 16px;overflow-x:auto;font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#e2e8f0;background:none;border:0}.code pre code{background:none;border:0;padding:0;font:inherit;color:inherit}
+.tk{color:#c4b5fd}.ts{color:#86efac}.tc{color:#94a3b8;font-style:italic}.tn{color:#fdba74}.tt{color:#7dd3fc}.ta{color:#fcd34d}
+.out{border-left:4px solid var(--ok);background:color-mix(in srgb,var(--ok) 9%,var(--panel));border-radius:0 10px 10px 0;padding:8px 14px;margin:0 0 12px}.out b{font-size:13px;color:var(--ok)}.out pre{margin:4px 0 0;padding:0;border:0;background:none;font:13.5px/1.55 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);overflow-x:auto}
+.iq{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--bg)}.iq summary{cursor:pointer;font-weight:600;padding:10px 14px}.iq p,.iq .code{margin:0 14px 12px}
+.jkey{border-left:4px solid var(--brand2)}
+.soonbox{text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:32px 20px;margin:14px 0}.soonbox .mico{font-size:56px}.soonbox h2{margin:10px 0}
+.jprev{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:9px 16px;border-radius:6px;cursor:pointer;text-align:left}
+nav .jcourse{margin:2px 6px 12px;display:flex;flex-direction:column;gap:4px}nav .jcourse b{font-size:15px}nav .jcourse small{color:var(--mut);font-size:13px}
+.pbar{height:8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);overflow:hidden}.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand1),var(--brand2))}
+.jfilter{width:calc(100% - 12px);margin:0 6px 10px;font-size:14px;padding:8px 10px}
+.jph{margin:2px 0}.jph summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px;font-weight:600;font-size:14px;padding:8px;border-radius:6px}.jph summary::-webkit-details-marker{display:none}.jph summary:hover{background:var(--bg)}.jph summary small{color:var(--mut);font-weight:400}.jph[open] summary{color:var(--acc)}
+nav .jph button{padding-left:16px;font-size:14px}nav button small{color:var(--mut);font-size:12px}.jnone{margin:8px}
+@media(max-width:800px){.oneline{font-size:16.5px}.code pre,.out pre{font-size:12.5px}.jsec h2{font-size:19px}.jtoc{flex-wrap:nowrap;overflow-x:auto;margin-left:-2px;padding-bottom:6px}.jtoc a{white-space:nowrap}.nextrow button{flex:1 1 100%}}

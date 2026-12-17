@@ -26,7 +26,17 @@ out.intro=0;for(const n of [...new Set([...Object.keys(REF),...Object.keys(LESS)
    if(c<2)throw new Error('only '+c+' frame(s)');out.animated++}
   catch(e){fail(n+' / '+row[0]+': '+e.message)}})}
 })()`,ctx);
-vm.runInContext("if(!Home||Home.courses.length<5||!Home.courses[0].ready||Home.courses.slice(1).some(c=>c.ready))throw new Error('Home page course cards are wrong')",ctx);
+vm.runInContext("if(!Home||Home.courses.length<5||Home.courses.filter(c=>c.ready).map(c=>c.id).join()!=='dsa,java'||Home.courses.some(c=>c.ready&&!c.hash))throw new Error('Home page course cards are wrong')",ctx);
+vm.runInContext(`(()=>{const ids=new Set();if(JTOP.length!==142)throw new Error('Java outline should have 142 topics, has '+JTOP.length);JTOP.forEach(t=>{if(ids.has(t.id))throw new Error('Duplicate Java topic id '+t.id);ids.add(t.id)});
+const need=['lv','min','def','what','why','apps','syn','use','smp','real','bad','tip','iq','qz','tr','key'];
+for(const id in JC){if(!ids.has(id))throw new Error('Java content for unknown topic '+id);const C=JC[id];for(const k of need)if(!C[k]||(Array.isArray(C[k])&&!C[k].length))throw new Error('Java topic '+id+' is missing '+k);
+ if(!C.syn.c||!C.smp.c||!C.smp.o)throw new Error('Java topic '+id+' needs syntax code and sample code with output');
+ C.qz.forEach(q=>{if(!(q[2]>=0&&q[2]<q[1].length))throw new Error('Java topic '+id+' has a quiz answer out of range')});
+ (C.rel||[]).forEach(r=>{if(!ids.has(r))throw new Error('Java topic '+id+' relates to unknown topic '+r)});
+ if(C.demo!==undefined&&!LESS['Java Demos'].algos[C.demo])throw new Error('Java topic '+id+' uses a missing demo');
+ if(!jhl(C.smp.c).includes('<span'))throw new Error('Highlighter produced nothing for '+id);
+ const h=jhl('String s = "a<b"; // note');if(h.includes('<b'))throw new Error('Highlighter did not escape HTML')}
+})()`,ctx);
 const o=ctx.__out;
 console.log(`Sheet lessons outside Sorting: ${o.total}, intro lessons: ${o.intro}, animated and passing (all): ${o.animated}, frames drawn: ${o.frames}`);
 if(o.fail.length){console.log('\nFAILURES ('+o.fail.length+'):');o.fail.slice(0,15).forEach(f=>console.log(' - '+f));if(o.fail.length>15)console.log(' ...and '+(o.fail.length-15)+' more');process.exit(1)}
